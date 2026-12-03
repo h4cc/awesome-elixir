@@ -1737,6 +1737,7 @@ There are [other sites with curated lists of elixir packages](#other-awesome-lis
 ## Translations and Internationalizations
 *Libraries and tools providing translations or internationalizations.*
 
+* [accept_language](https://github.com/cyril/accept_language.ex) - Parser for the Accept-Language HTTP header that picks the best match among your available locales.
 * [exkanji](https://github.com/ikeikeikeike/exkanji) - A Elixir library for translating between hiragana, katakana, romaji and kanji. It uses Mecab.
 * [exromaji](https://github.com/ikeikeikeike/exromaji) - A Elixir library for translating between hiragana, katakana and romaji.
 * [free PO editor](https://pofile.net/free-po-editor) - A tool for translating PO files.
