@@ -1306,6 +1306,7 @@ There are [other sites with curated lists of elixir packages](#other-awesome-lis
 *Libraries and tools for package and dependency management.*
 
 * [Hex](https://hex.pm/) - A package manager for the Erlang ecosystem.
+* [Hex.pm MCP](https://github.com/theluckystrike/hexpm-elixir-erlang-ecosystem-mcp) - Model Context Protocol server for Hex.pm Elixir and Erlang package search, release metadata, and retirement checks.
 * [rebar3_hex](https://github.com/hexpm/rebar3_hex) - Hex.pm plugin for rebar3.
 
 ## PDF
