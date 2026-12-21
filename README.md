@@ -1980,6 +1980,7 @@ Various resources, such as books, websites and articles, for improving your Elix
 ## Websites
 *Useful Elixir-related websites.*
 
+* [Mockatoo Phoenix Guide](https://mockatoo.globalunderdog.com/docs/phoenix) - Guide and runnable Ueberauth example for testing Google, GitHub, Apple, and Facebook OAuth sign-in in Phoenix without real provider apps.
 * [30 Days of Elixir](https://github.com/seven1m/30-days-of-elixir) - A walk through the Elixir language in 30 exercises.
 * [BEAM Community](http://beamcommunity.github.io/) - From distributed systems, to robust servers and language design on the Erlang VM.
 * [Benjamin Tan - Learnings & Writings](http://benjamintan.io/blog/tags/elixir/) - A blog consisting of mostly Elixir posts.
