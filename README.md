@@ -108,6 +108,7 @@ There are [other sites with curated lists of elixir packages](#other-awesome-lis
 *Libraries and tools for working with actors and such.*
 * [alf](https://github.com/antonmi/ALF) - Flow-based Application Layer Framework.
 * [bpe](https://github.com/spawnproc/bpe) - Business Process Engine in Erlang. ([Doc](https://bpe.n2o.dev)).
+* [poolboy_continued](https://github.com/akdilsiz/poolboy-continued) - Worker pool for Erlang and Elixir, a maintained fork of Poolboy.
 * [pooler](https://github.com/seth/pooler) - An OTP Process Pool Application.
 * [poolex](https://github.com/general-CbIC/poolex) - Pure elixir pool manager.
 * [spawn](https://github.com/eigr/spawn) - Elixir poliglot actors service mesh.
