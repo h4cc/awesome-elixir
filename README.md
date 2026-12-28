@@ -1762,6 +1762,7 @@ There are [other sites with curated lists of elixir packages](#other-awesome-lis
 * [exjprop](https://github.com/stocks29/exjprop) - Elixir library for reading Java properties files from various sources.
 * [fitex](https://github.com/timdeputter/FitEx) - FitEx is a Macro-Module which provides a bit of sugar for function definitions.
 * [global](https://github.com/mgwidmann/global) - Wrapper of the Erlang `:global` module.
+* [home_project_calculators_ex](https://github.com/instabids/home_project_calculators_ex) - Zero-dependency pure-math residential sizing calculators and OHQS v1.9.0 offline validators.
 * [mandrake](https://github.com/mbasso/mandrake) - Mandrake is a functional programming library that bring something else magic in elixir.
 * [mnemonix](https://github.com/christhekeele/mnemonix) - A unified interface to key/value stores.
 * [once_more](https://github.com/vegris/once_more) - Simple retries with composable backoff strategies.
