@@ -397,7 +397,7 @@ There are [other sites with curated lists of elixir packages](#other-awesome-lis
 * [Guri](https://github.com/elvio/guri) - Automate tasks using chat messages.
 * [hedwig](https://github.com/hedwig-im/hedwig) - XMPP Client/Bot Framework for Elixir.([Docs](https://hexdocs.pm/hedwig/readme.html)).
 * [kaguya](https://github.com/Luminarys/Kaguya) - A small, powerful, and modular IRC bot.
-* [sexy](https://github.com/Puremag1c/Sexy) - Telegram framework for Elixir: bots on the Bot API and userbots on TDLib.
+* [sexy](https://github.com/Puremag1c/Sexy) - Telegram framework for Elixir: bots on the Bot API and Telegram clients on TDLib.
 * [slacker](https://github.com/koudelka/slacker) - A bot library for the Slack chat service.
 * [yocingo](https://github.com/Yawolf/yocingo) - Create your own Telegram Bot.
 
